@@ -1,3 +1,6 @@
 node_modules/
 .DS_Store
 dist/
+
+# source manual (third-party, kept local only)
+*.pdf
