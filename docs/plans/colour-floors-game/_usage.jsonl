@@ -33,3 +33,4 @@
 {"event":"pending","ts":"2026-12-19T14:28:36Z","agent_type":"document-writer","description":"Phase 4/4: documentation","phase":"documentation","aspect":null,"pass":null}
 {"event":"start","ts":"2026-12-19T14:28:40Z","agent_id":"a6e74fb5b7f9c26bc","agent_type":"document-writer"}
 {"event":"stop","ts":"2026-12-19T14:28:56Z","agent_id":"a4f13ffdb7cdac980","agent_type":"","model":null,"input_tokens":null,"output_tokens":null,"cache_creation_input_tokens":null,"cache_read_input_tokens":null,"turns":null,"cost_usd":null,"pricing_note":null,"last_message_chars":69,"usage_source":"transcript_missing"}
+{"event":"stop","ts":"2026-12-19T14:29:45Z","agent_id":"a6e74fb5b7f9c26bc","agent_type":"document-writer","model":"claude-haiku-5-5","input_tokens":14,"output_tokens":7084,"cache_creation_input_tokens":38870,"cache_read_input_tokens":164111,"turns":7,"cost_usd":0.100433,"pricing_note":null,"last_message_chars":1931,"usage_source":"measured"}
